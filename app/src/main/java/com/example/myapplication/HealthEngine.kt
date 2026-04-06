@@ -3,7 +3,7 @@ package com.example.myapplication
 fun clasificarIMC(peso: Double, altura: Double): String {
     // Calculo del peso
     val imc = peso / (altura * altura)
-    var res = ""
+    var res: String
     // Estructura when que clasifica el caso y nos devuelve un String de resultado
     when {
         imc < 18.5 -> res = "Bajo peso"
